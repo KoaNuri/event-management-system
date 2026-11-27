@@ -6,7 +6,9 @@ A full-stack web application for creating, managing, and booking events with rol
 
 ## Demo Video
 
-[[https://img.youtube.com/vi/i5sUp4Lc1I0/hqdefault.jpg]](https://youtu.be/i5sUp4Lc1I0)
+<a href="https://youtu.be/i5sUp4Lc1I0">
+  <img src="https://img.youtube.com/vi/i5sUp4Lc1I0/hqdefault.jpg" alt="Watch the Demo Video" width="480" />
+</a>
 
 *[Watch on YouTube](https://youtu.be/i5sUp4Lc1I0)*
 
